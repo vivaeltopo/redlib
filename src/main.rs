@@ -250,6 +250,9 @@ async fn main() {
 		.at("/highlighted.js")
 		.get(|_| resource(include_str!("../static/highlighted.js"), "text/javascript", false).boxed());
 	app
+		.at("/panel-toggle.js")
+		.get(|_| resource(include_str!("../static/panel-toggle.js"), "text/javascript", false).boxed());
+	app
 		.at("/check_update.js")
 		.get(|_| resource(include_str!("../static/check_update.js"), "text/javascript", false).boxed());
 	app.at("/copy.js").get(|_| resource(include_str!("../static/copy.js"), "text/javascript", false).boxed());

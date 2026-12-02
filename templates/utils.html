@@ -310,9 +310,10 @@
     &#x2022;
     {% endif %}
     <span class="label"> Upvotes</span></div>
-	<div class="post_body post_preview">
-		{{ post.body|safe }}
-	</div>
+    <div class="post_body post_preview">
+        {{ post.body|safe }}
+    </div>
+    <button type="button" data-toggle-panel>[+]</button>
 
 	{% call poll(post) %}
 

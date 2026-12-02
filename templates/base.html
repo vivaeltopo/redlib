@@ -25,10 +25,12 @@
 		<link rel="search" type="application/opensearchdescription+xml" title="Search Redlib" href="/opensearch.xml">
 		<!-- PWA Manifest -->
 		<link rel="manifest" type="application/json" href="/manifest.json">
-		<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico"> 
+		<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
 		<link rel="stylesheet" type="text/css" href="/style.css?v={{ crate::utils::stylesheet_version() }}">
 		<!-- Video quality -->
 		<div id="video_quality" data-value="{{ prefs.video_quality }}"></div>
+		<!-- Toggle Post size -->
+		<script src="/panel-toggle.js" defer></script>
 		{% endblock %}
 		</head>
 	<body class="
@@ -64,7 +66,7 @@
 				</a>
 			</div>
 		</nav>
-		
+
 		<!-- MAIN CONTENT -->
 		{% block body %}
 		<main>
