@@ -1378,6 +1378,7 @@ a.search_subreddit:hover .search_subreddit_name {
 }
 
 .post {
+    position: relative;
     border-radius: 5px;
     background: var(--post);
     box-shadow: var(--shadow);
@@ -1691,11 +1692,28 @@ a.search_subreddit:hover .search_subreddit_name {
 
 /* Used only for text post preview */
 .post_preview {
-    -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent);
-    mask-image: linear-gradient(180deg, #000 60%, transparent);
-    opacity: 0.8;
-    max-height: 250px;
+    max-height: 500px;
     overflow: hidden;
+}
+
+.post_preview.has-bottom-gradient {
+  -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent);
+  mask-image: linear-gradient(to bottom, #000 60%, transparent);
+}
+
+.post > button {
+  display: none;
+}
+
+.post > button.post_preview_button {
+  display: inline-block;
+}
+
+.post > button[data-toggle-panel] {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  z-index: 1;
 }
 
 .post_footer {

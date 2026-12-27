@@ -35,6 +35,8 @@
             <script src="/autoplayVisible.js?v={{ crate::utils::short_git_hash() }}" defer></script>
 		<!-- Video quality -->
             <div id="video_quality" data-value="{{ prefs.video_quality }}"></div>
+        <!-- Toggle Post size -->
+            <script src="/panel-toggle.js" defer></script>
         {% endblock %}
     </head>
     {#- With a notice bar, a fixed navbar becomes a sticky header: the bar can wrap, so its height isn't known -#}
